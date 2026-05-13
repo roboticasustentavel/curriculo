@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>André Cardoso | Links</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:400px;
+      text-align:center;
+      padding:40px 30px;
+      border-radius:24px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .profile-img{
+      width:130px;
+      height:130px;
+      border-radius:50%;
+      object-fit:cover;
+      border:4px solid white;
+      margin-bottom:20px;
+    }
+
+    h1{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+
+    p{
+      color:#cbd5e1;
+      margin-bottom:30px;
+      font-size:15px;
+    }
+
+    .links{
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+    }
+
+    .link-btn{
+      text-decoration:none;
+      color:white;
+      background:#2563eb;
+      padding:16px;
+      border-radius:14px;
+      font-size:18px;
+      font-weight:bold;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(37,99,235,0.4);
+    }
+
+    .link-btn:hover{
+      transform:translateY(-3px);
+      background:#3b82f6;
+    }
+
+    footer{
+      margin-top:30px;
+      font-size:13px;
+      color:#94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img 
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOb-N2UJMN-NYON7zE8TrnKr4Y70dpkneHoA&s" 
+      alt="André Cardoso"
+      class="profile-img"
+    />
+
+    <h1>André Cardoso</h1>
+    <p>Currículo Profissional • Links Oficiais</p>
+
+    <div class="links">
+      <a 
+        class="link-btn" 
+        href="https://github.com/acaandre" 
+        target="_blank"
+      >
+        GitHub
+      </a>
+
+      <a 
+        class="link-btn" 
+        href="https://www.linkedin.com/in/andrecardosoa/?skipRedirect=true" 
+        target="_blank"
+      >
+        LinkedIn
+      </a>
+
+      <a 
+        class="link-btn" 
+        href="https://www.instagram.com/robotica_sustentavel/" 
+        target="_blank"
+      >
+        Instagram
+      </a>
+    </div>
+
+    <footer>
+      © 2026 André Cardoso
+    </footer>
+  </div>
+
+</body>
+</html>
